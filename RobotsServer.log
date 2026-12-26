@@ -11,3 +11,12 @@
 [                main] [ INFO] (12:59:19.737) Robots Server started on port 11889
 [                main] [ INFO] (12:59:25.254) Client connected
 [            Thread-0] [ INFO] (13:24:42.354) Client disconnected: /127.0.0.1
+[                main] [ INFO] (13:29:44.790) Robots Server started on port 11889
+[                main] [ INFO] (13:29:45.204) Client connected
+[            Thread-0] [ INFO] (13:53:10.399) Client disconnected: /127.0.0.1
+[                main] [ INFO] (13:53:57.082) Robots Server started on port 11889
+[                main] [ INFO] (13:53:57.614) Client connected
+[            Thread-0] [ INFO] (14:11:28.105) Client disconnected: /127.0.0.1
+[                main] [ INFO] (14:19:31.819) Robots Server started on port 11889
+[                main] [ INFO] (14:19:32.446) Client connected
+[            Thread-0] [ INFO] (14:25:28.863) Client disconnected: /127.0.0.1
