@@ -1,0 +1,12 @@
+[                main] [ INFO] (11:28:02.687) Robots Server started on port 11889
+[                main] [ INFO] (11:28:03.022) Client connected
+[            Thread-0] [ INFO] (11:30:25.923) SendSAS invoked
+[            Thread-0] [ INFO] (12:46:50.752) Client disconnected: /127.0.0.1
+[                main] [ INFO] (12:47:09.157) Robots Server started on port 11889
+[                main] [ INFO] (12:47:09.804) Client connected
+[            Thread-0] [ INFO] (12:49:15.399) Client disconnected: /127.0.0.1
+[                main] [ INFO] (12:49:33.114) Robots Server started on port 11889
+[                main] [ INFO] (12:49:33.612) Client connected
+[            Thread-0] [ INFO] (12:51:05.185) SendSAS invoked
+[                main] [ INFO] (12:59:19.737) Robots Server started on port 11889
+[                main] [ INFO] (12:59:25.254) Client connected
