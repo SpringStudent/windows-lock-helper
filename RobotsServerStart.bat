@@ -21,5 +21,5 @@ if "!PORT!"=="" (
 )
 
 echo ×îÖÕ¶Ë¿Ú: !PORT!
-start "" javaw -jar -DrobotPort=!PORT! -DconfigFile="%~dp0Config.properties"  "%~dp0RobotsServer.jar" 
+start "" javaw -DrobotPort=!PORT! -DconfigFile="%~dp0Config.properties" -DremoteDesktopControl.log=file "-DremoteDesktopControl.home=%~dp0." -DremoteDesktopControl.application.name=RobotsServer -jar "%~dp0RobotsServer.jar"
 exit
